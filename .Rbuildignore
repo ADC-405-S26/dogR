@@ -1,0 +1,13 @@
+^project\.Rproj$
+^\.Rproj\.user$
+^project\.Rcheck$
+^project.*\.tar\.gz$
+^project.*\.tgz$
+^note\.R$
+^LICENSE\.md$
+^README\.Rmd$
+^doc$
+^Meta$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
