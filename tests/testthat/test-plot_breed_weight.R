@@ -7,12 +7,12 @@ mock_plot_data <- data.frame(
   check.names = FALSE
 )
 test_that("plot_breed_weight throws an error for breeds not in data", {
-  # Test 1: Random breeds crash safely
+  # Random breeds checks in data
   expect_error(plot_breed_weight("Golden Retriever", data = mock_plot_data))
 
-  # Test 2: Blanks crash safely
+  # Blanks check
   expect_error(plot_breed_weight("", data = mock_plot_data))
 
-  # Test 3: Numeric inputs crash safely
+  # Numeric inputs checks
   expect_error(plot_breed_weight("999", data = mock_plot_data))
 })

@@ -9,3 +9,6 @@ inst/doc
 /doc/
 /Meta/
 docs
+dogR.Rcheck/
+dogR*.tar.gz
+dogR*.tgz

@@ -27,7 +27,7 @@ filter_dogs(
 \item{data}{A data frame to filter. If NULL, loads the internal package dataset.}
 }
 \value{
-A filtered tibble/data.frame of individual dogs matching the criteria.
+A filtered data.frame of individual dogs matching the criteria.
 }
 \description{
 Filter Dog Dataset by Multiple Constraints

@@ -11,3 +11,7 @@
 ^_pkgdown\.yml$
 ^docs$
 ^pkgdown$
+^\.github$
+^dogR\.Rcheck$
+^dogR.*\.tar\.gz$
+^dogR.*\.tgz$
