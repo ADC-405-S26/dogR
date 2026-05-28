@@ -19,7 +19,7 @@ devtools::load_all()
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of dogR is to explore a dog dataset using functions to learn some fun characteristics and predictive modeling.
+The goal of `dogR` is to explore a dog dataset using functions to learn some fun characteristics and predictive modeling.
 
 ## Installation
 
@@ -29,11 +29,14 @@ You can install the development version of dogR from [GitHub](https://github.com
 # install.packages("devtools")
 devtools::install_github("ADC-405-S26/dogR")
 ```
+## Warning
+When loading into another project, ensure that all other packages are cleared or updated when running.
 
 ## Example
 
 Below are basic examples which shows you how to use the package's functions:
 
+Load the library
 ```{r example}
 library(dogR)
 

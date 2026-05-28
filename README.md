@@ -7,7 +7,7 @@
 
 <!-- badges: end -->
 
-The goal of dogR is to explore a dog dataset using functions to learn
+The goal of `dogR` is to explore a dog dataset using functions to learn
 some fun characteristics and predictive modeling.
 
 ## Installation
@@ -20,10 +20,17 @@ You can install the development version of dogR from
 devtools::install_github("ADC-405-S26/dogR")
 ```
 
+## Warning
+
+When loading into another project, ensure that all other packages are
+cleared or updated when running.
+
 ## Example
 
 Below are basic examples which shows you how to use the package’s
 functions:
+
+Load the library
 
 ``` r
 library(dogR)
@@ -76,8 +83,6 @@ breed
 
 ``` r
 plot_breed_weight("Poodle")
-#> Warning: Use of `` breed_sub$`Weight (kg)` `` is discouraged.
-#> ℹ Use `Weight (kg)` instead.
 ```
 
 <img src="man/figures/README-plot-1.png" alt="" width="100%" />

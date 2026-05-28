@@ -30,7 +30,7 @@ filter_dogs <- function(min_weight = NULL, max_weight = NULL, max_age = NULL, ge
   if (!is.null(color)) data <- data[tolower(data$Color) == tolower(color), ]
 
   if (nrow(data) == 0) {
-    message("No dogs matched your specific filter criteria.") #anything empty
+    message("No dogs matched your specific filter input") #anything empty
     return(NULL)
   }
 

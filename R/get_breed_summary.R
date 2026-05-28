@@ -19,9 +19,9 @@ get_breed_summary <- function(breed_name, data = NULL) {
     data <- readr::read_csv(path, show_col_types = FALSE)
   }
 
-  breed_sub <- data[tolower(trimws(data$Breed)) == tolower(trimws(breed_name)), ] #filters the breed
+  breed_sub <- data[data$Breed == breed_name, ]
   if (nrow(breed_sub) == 0) {
-    stop(paste("Breed '", breed_name, "' not found in the dataset."), call. = FALSE) #if breed isn't found
+    stop(paste("Breed '", breed_name, "' not found in the dataset."), call. = FALSE)
   }
 
   return (list(breed = breed_name,
