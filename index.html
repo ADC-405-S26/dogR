@@ -76,8 +76,21 @@
 <p>Load the library</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://adc-405-s26.github.io/dogR/">dogR</a></span><span class="op">)</span></span></code></pre></div>
-<p>Using get_breed_summary(x), you can get a quick summary of a specific dog breed.</p>
+<p>Load the data set</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="va">dogs_dataset</span> <span class="op">&lt;-</span> <span class="va">dogs_dataset</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">dogs_dataset</span><span class="op">)</span></span>
+<span><span class="co">#&gt; # A tibble: 6 × 5</span></span>
+<span><span class="co">#&gt;   Breed                `Age (Years)` `Weight (kg)` Color         Gender</span></span>
+<span><span class="co">#&gt;   &lt;chr&gt;                        &lt;dbl&gt;         &lt;dbl&gt; &lt;chr&gt;         &lt;chr&gt; </span></span>
+<span><span class="co">#&gt; 1 Airedale Terrier                13            35 White         Male  </span></span>
+<span><span class="co">#&gt; 2 Jack Russell Terrier            10            43 Tan           Female</span></span>
+<span><span class="co">#&gt; 3 Dogo Argentino                   2            16 Spotted       Female</span></span>
+<span><span class="co">#&gt; 4 Labrador Retriever               9            57 Bicolor       Male  </span></span>
+<span><span class="co">#&gt; 5 French Bulldog                  12            39 Spotted       Male  </span></span>
+<span><span class="co">#&gt; 6 French Bulldog                   9             8 Black and Tan Female</span></span></code></pre></div>
+<p>Using get_breed_summary(x), you can get a quick summary of a specific dog breed.</p>
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/get_breed_summary.html">get_breed_summary</a></span><span class="op">(</span><span class="st">"Airedale Terrier"</span><span class="op">)</span></span>
 <span><span class="co">#&gt; $breed</span></span>
 <span><span class="co">#&gt; [1] "Airedale Terrier"</span></span>
@@ -94,7 +107,7 @@
 <span><span class="co">#&gt; $most_common_color</span></span>
 <span><span class="co">#&gt; [1] "Tricolor"</span></span></code></pre></div>
 <p>filter_dogs() takes in multiple filtering variables and returns an updated table.</p>
-<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">small_young_dogs</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/filter_dogs.html">filter_dogs</a></span><span class="op">(</span></span>
 <span>  max_weight <span class="op">=</span> <span class="fl">10</span>, </span>
 <span>  max_age <span class="op">=</span> <span class="fl">3</span>, </span>
@@ -111,7 +124,7 @@
 <span><span class="co">#&gt; 5 Basenji                          2             8 Bicolor  Female</span></span>
 <span><span class="co">#&gt; 6 Pekingese                        2            10 Spotted  Female</span></span></code></pre></div>
 <p>plot_breed_weight(““) returns a weight distribution count for a specific breed</p>
-<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/plot_breed_weight.html">plot_breed_weight</a></span><span class="op">(</span><span class="st">"Poodle"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="reference/figures/README-plot-1.png" alt="" width="100%"></p>
 </div>

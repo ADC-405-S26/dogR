@@ -31,6 +31,23 @@ Load the library
 library(dogR)
 ```
 
+Load the data set
+
+``` r
+
+dogs_dataset <- dogs_dataset
+head(dogs_dataset)
+#> # A tibble: 6 × 5
+#>   Breed                `Age (Years)` `Weight (kg)` Color         Gender
+#>   <chr>                        <dbl>         <dbl> <chr>         <chr> 
+#> 1 Airedale Terrier                13            35 White         Male  
+#> 2 Jack Russell Terrier            10            43 Tan           Female
+#> 3 Dogo Argentino                   2            16 Spotted       Female
+#> 4 Labrador Retriever               9            57 Bicolor       Male  
+#> 5 French Bulldog                  12            39 Spotted       Male  
+#> 6 French Bulldog                   9             8 Black and Tan Female
+```
+
 Using get_breed_summary(x), you can get a quick summary of a specific
 dog breed.
 
