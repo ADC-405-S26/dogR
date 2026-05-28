@@ -55,7 +55,7 @@
 </h1></div>
 <!-- badges: start -->
 <!-- badges: end -->
-<p>The goal of dogR is to explore a dog dataset using functions to learn some fun characteristics and predictive modeling.</p>
+<p>The goal of <code>dogR</code> is to explore a dog dataset using functions to learn some fun characteristics and predictive modeling.</p>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
@@ -65,9 +65,15 @@
 <span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"ADC-405-S26/dogR"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
+<h2 id="warning">Warning<a class="anchor" aria-label="anchor" href="#warning"></a>
+</h2>
+<p>When loading into another project, ensure that all other packages are cleared or updated when running.</p>
+</div>
+<div class="section level2">
 <h2 id="example">Example<a class="anchor" aria-label="anchor" href="#example"></a>
 </h2>
 <p>Below are basic examples which shows you how to use the package’s functions:</p>
+<p>Load the library</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://adc-405-s26.github.io/dogR/">dogR</a></span><span class="op">)</span></span></code></pre></div>
 <p>Using get_breed_summary(x), you can get a quick summary of a specific dog breed.</p>
@@ -106,9 +112,7 @@
 <span><span class="co">#&gt; 6 Pekingese                        2            10 Spotted  Female</span></span></code></pre></div>
 <p>plot_breed_weight(““) returns a weight distribution count for a specific breed</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="reference/plot_breed_weight.html">plot_breed_weight</a></span><span class="op">(</span><span class="st">"Poodle"</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Warning: Use of `` breed_sub$`Weight (kg)` `` is discouraged.</span></span>
-<span><span class="co">#&gt; ℹ Use `Weight (kg)` instead.</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="reference/plot_breed_weight.html">plot_breed_weight</a></span><span class="op">(</span><span class="st">"Poodle"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="reference/figures/README-plot-1.png" alt="" width="100%"></p>
 </div>
 </div>
