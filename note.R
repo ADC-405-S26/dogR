@@ -8,7 +8,6 @@ library(devtools)
 getwd() # should see /cloud/project
 
 usethis::use_directory("inst/extdata") # folder for csv file
-
 ##loads all the R script files for functions
 usethis::use_r("get_breed_summary")
 devtools::load_all()

@@ -42,6 +42,12 @@ library(dogR)
 
 ```
 
+Load the data set
+```{r}
+dogs_dataset <- dogs_dataset
+head(dogs_dataset)
+```
+
 Using get_breed_summary(x), you can get a quick summary of a specific dog breed.
 ```{r summary}
 get_breed_summary("Airedale Terrier")
